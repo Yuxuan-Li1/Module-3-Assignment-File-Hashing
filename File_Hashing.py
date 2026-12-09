@@ -128,11 +128,11 @@ def main():
                 print(f"Hash value ({args.algorithm}): {hash_value}")
 
         #check error
-        except (OSError, ValueError) as error:
-            print(f"Error: {error}", file=sys.stderr)
-            return 2
+    except (OSError, ValueError) as error:
+        print(f"Error: {error}", file=sys.stderr)
+        return 2
     
-        return 0
+    return 0
 
 #Use PowerShell to run the script.
 if __name__ == "__main__":
